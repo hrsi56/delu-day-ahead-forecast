@@ -1,0 +1,5450 @@
+{
+ "day": "2026-12-08",
+ "records": [
+  {
+   "body": "bodies/934a8a963372e6fa8d26205fa2459d94e501d183c283b12625e8aa7784f7655b.gz",
+   "bytes": 6008,
+   "covers": [],
+   "document_time_utc": null,
+   "error": null,
+   "id": "price-smard-index-00@20261207T043125Zn0000",
+   "input": "price_index",
+   "note": "",
+   "origin": "smard retrieval",
+   "provenance": "live",
+   "publication": {},
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "metadata"
+    ],
+    "url": "https://www.smard.de/app/chart_data/4169/DE-LU/index_quarterhour.json"
+   },
+   "resolution": "quarterhour",
+   "retrieved_utc": "2026-12-07T04:31:25Z",
+   "role": "index",
+   "sha256": "934a8a963372e6fa8d26205fa2459d94e501d183c283b12625e8aa7784f7655b",
+   "source": "smard",
+   "status": 200
+  },
+  {
+   "body": "bodies/20a73980e7849310e977e6815653ea8125803b8d57a0ad81cd12ff4d32920711.gz",
+   "bytes": 15427,
+   "covers": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "document_time_utc": "2026-12-05T12:13:43Z",
+   "error": null,
+   "id": "price-smard-bucket-01@20261207T043125Zn0000",
+   "input": "price",
+   "note": "",
+   "origin": "smard retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-05": {
+     "basis": "tier 2 (ruling 2): SDAC results for delivery day P are published no later than one hour after the 12:00 gate on P-1, so by 13:00 Europe/Berlin (Reg. 543/2013 Art. 12(1)(d); CACM Arts. 47-48; the tier register)",
+     "basis_id": "documented_schedule",
+     "utc": "2026-12-04T12:00:00Z"
+    },
+    "2026-12-06": {
+     "basis": "tier 2 (ruling 2): SDAC results for delivery day P are published no later than one hour after the 12:00 gate on P-1, so by 13:00 Europe/Berlin (Reg. 543/2013 Art. 12(1)(d); CACM Arts. 47-48; the tier register)",
+     "basis_id": "documented_schedule",
+     "utc": "2026-12-05T12:00:00Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "market",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06"
+    ],
+    "url": "https://www.smard.de/app/chart_data/4169/DE-LU/4169_DE-LU_quarterhour_1795993200000.json"
+   },
+   "resolution": "quarterhour",
+   "retrieved_utc": "2026-12-07T04:31:26Z",
+   "role": "bucket",
+   "sha256": "20a73980e7849310e977e6815653ea8125803b8d57a0ad81cd12ff4d32920711",
+   "source": "smard",
+   "status": 200
+  },
+  {
+   "body": "bodies/18233a32e3039cf9f04061bfa96805d744e4b320306dfdc9192ee95607310a28.gz",
+   "bytes": 14358,
+   "covers": [
+    "2026-12-07"
+   ],
+   "document_time_utc": "2026-12-06T12:23:45Z",
+   "error": null,
+   "id": "price-smard-bucket-02@20261207T043125Zn0000",
+   "input": "price",
+   "note": "",
+   "origin": "smard retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-07": {
+     "basis": "tier 2 (ruling 2): SDAC results for delivery day P are published no later than one hour after the 12:00 gate on P-1, so by 13:00 Europe/Berlin (Reg. 543/2013 Art. 12(1)(d); CACM Arts. 47-48; the tier register)",
+     "basis_id": "documented_schedule",
+     "utc": "2026-12-06T12:00:00Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "url": "https://www.smard.de/app/chart_data/4169/DE-LU/4169_DE-LU_quarterhour_1796598000000.json"
+   },
+   "resolution": "quarterhour",
+   "retrieved_utc": "2026-12-07T04:31:26Z",
+   "role": "bucket",
+   "sha256": "18233a32e3039cf9f04061bfa96805d744e4b320306dfdc9192ee95607310a28",
+   "source": "smard",
+   "status": 200
+  },
+  {
+   "body": "bodies/0b77dfff53273607456d88a75ea7bc71ce748b67b894a0e0937e9d0a6e86c907.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T04:31:51Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T043126Zn0003",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T04:31:51Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T04:31:51Z",
+   "role": "document",
+   "sha256": "0b77dfff53273607456d88a75ea7bc71ce748b67b894a0e0937e9d0a6e86c907",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/404360d204a8c97a30a2194b8294b12470b87f9b92fc65fd8e62e0aa4831f969.gz",
+   "bytes": 955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-listing-f021",
+   "input": "gfs_listing",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;1f7d6d45357021e847f928c57e86a5e2&quot;",
+     "size": 41252,
+     "utc": "2026-12-07T03:42:36Z"
+    },
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;4debdfa1676fcae212f1b5d401f48332&quot;",
+     "size": 525097022,
+     "utc": "2026-12-07T03:42:26Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "list-type": "2",
+     "prefix": "gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f021"
+    },
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "404360d204a8c97a30a2194b8294b12470b87f9b92fc65fd8e62e0aa4831f969",
+   "source": "aws",
+   "status": 200
+  },
+  {
+   "body": "bodies/7d4dce024ce7af9d5855e24198e9e5e7a50a73a570535dceb1fbc65dfcca7c3d.gz",
+   "bytes": 955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-listing-f024",
+   "input": "gfs_listing",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;f39bce13849818dbe4983e595180f69c&quot;",
+     "size": 41249,
+     "utc": "2026-12-07T03:58:26Z"
+    },
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;5f05a3ed667f24a61d8bd28c8c43a3e5&quot;",
+     "size": 527456182,
+     "utc": "2026-12-07T03:58:15Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "list-type": "2",
+     "prefix": "gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f024"
+    },
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "7d4dce024ce7af9d5855e24198e9e5e7a50a73a570535dceb1fbc65dfcca7c3d",
+   "source": "aws",
+   "status": 200
+  },
+  {
+   "body": "bodies/d383e6c18af671ef12080af68101d7f9ad12a82de39e75af2f65df4a2fc73faa.gz",
+   "bytes": 955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-listing-f027",
+   "input": "gfs_listing",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;c21279c65663fd8c93929f3110331235&quot;",
+     "size": 41252,
+     "utc": "2026-12-07T03:43:58Z"
+    },
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;ef3804d602da61717459f6f2dbbbc829&quot;",
+     "size": 524358720,
+     "utc": "2026-12-07T03:43:48Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "list-type": "2",
+     "prefix": "gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f027"
+    },
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "d383e6c18af671ef12080af68101d7f9ad12a82de39e75af2f65df4a2fc73faa",
+   "source": "aws",
+   "status": 200
+  },
+  {
+   "body": "bodies/18db959ba8924e72f4dac5515baf3d8e73d35f4baa3a9385cf281b4ff36193cb.gz",
+   "bytes": 955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-listing-f030",
+   "input": "gfs_listing",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;37c227a1b7a35f6b79cc51793d994c55&quot;",
+     "size": 41253,
+     "utc": "2026-12-07T03:59:28Z"
+    },
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;3a090da665118b673f2a8dfe335ca8f8&quot;",
+     "size": 523216133,
+     "utc": "2026-12-07T03:59:17Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "list-type": "2",
+     "prefix": "gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f030"
+    },
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "18db959ba8924e72f4dac5515baf3d8e73d35f4baa3a9385cf281b4ff36193cb",
+   "source": "aws",
+   "status": 200
+  },
+  {
+   "body": "bodies/5277d2d9ea29b118ec7ffde303e13dc15e7c1409c8553acca95b108bef7d3d77.gz",
+   "bytes": 955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-listing-f033",
+   "input": "gfs_listing",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;d18d04462133fe1b916dd49c8608bff8&quot;",
+     "size": 41252,
+     "utc": "2026-12-07T03:45:32Z"
+    },
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;022f433c069c255a86564751f3a1d456&quot;",
+     "size": 523468715,
+     "utc": "2026-12-07T03:45:22Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "list-type": "2",
+     "prefix": "gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f033"
+    },
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "5277d2d9ea29b118ec7ffde303e13dc15e7c1409c8553acca95b108bef7d3d77",
+   "source": "aws",
+   "status": 200
+  },
+  {
+   "body": "bodies/eae5905ab64b4e9c47833f0a49c8d0b17076d77c62a68591ccd4ef99c183614d.gz",
+   "bytes": 955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-listing-f036",
+   "input": "gfs_listing",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;d33635595fd014ed57f880e73bfc0829&quot;",
+     "size": 41253,
+     "utc": "2026-12-07T03:47:11Z"
+    },
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;b470805785eee8a1de81a50e72ea30f8&quot;",
+     "size": 527415268,
+     "utc": "2026-12-07T03:46:59Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "list-type": "2",
+     "prefix": "gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f036"
+    },
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "eae5905ab64b4e9c47833f0a49c8d0b17076d77c62a68591ccd4ef99c183614d",
+   "source": "aws",
+   "status": 200
+  },
+  {
+   "body": "bodies/791bb9bae52d2e05c279faeaa66fac5829a86ebcdc1d9f0ea0e48df6ac02ace8.gz",
+   "bytes": 955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-listing-f039",
+   "input": "gfs_listing",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;8bdebb7b3d292a156b301a896f17fbf2&quot;",
+     "size": 41256,
+     "utc": "2026-12-07T03:47:40Z"
+    },
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;50f57c1fbdb12e4cc9fdccf0018c8038&quot;",
+     "size": 525286777,
+     "utc": "2026-12-07T03:47:28Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "list-type": "2",
+     "prefix": "gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f039"
+    },
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "791bb9bae52d2e05c279faeaa66fac5829a86ebcdc1d9f0ea0e48df6ac02ace8",
+   "source": "aws",
+   "status": 200
+  },
+  {
+   "body": "bodies/c95228e6a0b677f03cd0aa0eebea40b6a759e29ebe203fef56809501687dc16f.gz",
+   "bytes": 955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-listing-f042",
+   "input": "gfs_listing",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;529a6be9fb04b3782fc8d64e3ac49eac&quot;",
+     "size": 41254,
+     "utc": "2026-12-07T03:47:47Z"
+    },
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;279573c8c773f2f74a2c4ad1e2090cac&quot;",
+     "size": 523953016,
+     "utc": "2026-12-07T03:47:36Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "list-type": "2",
+     "prefix": "gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f042"
+    },
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "c95228e6a0b677f03cd0aa0eebea40b6a759e29ebe203fef56809501687dc16f",
+   "source": "aws",
+   "status": 200
+  },
+  {
+   "body": "bodies/d239eb0aa33e82e8753d52d173742f31e95ca350e40ec8c7c63f7ab5575f6e6a.gz",
+   "bytes": 955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-listing-f045",
+   "input": "gfs_listing",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;73b3849ee13ecaebcbf0321c3dac06a7&quot;",
+     "size": 41253,
+     "utc": "2026-12-07T03:54:13Z"
+    },
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;6a20f77b9ef77ca3373038b0c38e845f&quot;",
+     "size": 519830133,
+     "utc": "2026-12-07T03:54:02Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "list-type": "2",
+     "prefix": "gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f045"
+    },
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "d239eb0aa33e82e8753d52d173742f31e95ca350e40ec8c7c63f7ab5575f6e6a",
+   "source": "aws",
+   "status": 200
+  },
+  {
+   "body": "bodies/5ced342cf099d62b9b7eaab4b0fdd7709d803e05fcf68c99a7b76427d3f29b1c.gz",
+   "bytes": 955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-listing-f048",
+   "input": "gfs_listing",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;342561effa34f9431e20677b7dd98b12&quot;",
+     "size": 41249,
+     "utc": "2026-12-07T03:51:21Z"
+    },
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "etag": "&quot;730be30e549ba142d94977c8b23a6d0e&quot;",
+     "size": 518227697,
+     "utc": "2026-12-07T03:51:10Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "list-type": "2",
+     "prefix": "gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f048"
+    },
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/"
+   },
+   "retrieved_utc": "2026-12-07T04:31:56Z",
+   "sha256": "5ced342cf099d62b9b7eaab4b0fdd7709d803e05fcf68c99a7b76427d3f29b1c",
+   "source": "aws",
+   "status": 200
+  },
+  {
+   "body": "bodies/3b0ce94d46b8165b06334db178dfd90ef5681957d250df8cbd113c3452c3e6b1.gz",
+   "bytes": 41252,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-index-f021",
+   "input": "gfs_index",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:42:36Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f021.idx"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "3b0ce94d46b8165b06334db178dfd90ef5681957d250df8cbd113c3452c3e6b1",
+   "source": "aws",
+   "status": 200,
+   "target_lines": [
+    "588:413867475:d=2026120700:UGRD:10 m above ground:21 hour fcst:",
+    "589:414831756:d=2026120700:VGRD:10 m above ground:21 hour fcst:",
+    "653:452960437:d=2026120700:DSWRF:surface:18-21 hour ave fcst:",
+    "689:486876670:d=2026120700:UGRD:100 m above ground:21 hour fcst:",
+    "690:487466957:d=2026120700:VGRD:100 m above ground:21 hour fcst:"
+   ]
+  },
+  {
+   "body": null,
+   "bytes": 817272,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f021-dswrf",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.02,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:42:26Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     452960437,
+     453777708
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f021"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "d5d9339a2045ae4225a98748841afecf5577f215860dea2c1c25645104e79a18",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 964281,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f021-u10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:42:26Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     413867475,
+     414831755
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f021"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "8b5028739c8bec6d8d4e714fd150fb34ad95c8d2ea27bd3883c808351639ae27",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 590287,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f021-u100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:42:26Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     486876670,
+     487466956
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f021"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "d8ddf7eee99729ad9a7967b8ae1d852d271c4102266c3d5928e16086b5c989d1",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 942072,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f021-v10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:42:26Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     414831756,
+     415773827
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f021"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "95583e73fa720d517efad72d8817ebc2c72334c68d222686f8ff427511c76ce9",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 581606,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f021-v100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:42:26Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     487466957,
+     488048562
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f021"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "cf0628e04f8bca8e4aaf18b091b09db1b66264ee1f2ba6ec23047f73aeda720d",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": "bodies/6d864ffd926e13772abf01477126ec9a846b42b0e69e305a4ce18e24c86e9b6e.gz",
+   "bytes": 41249,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-index-f024",
+   "input": "gfs_index",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:58:26Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f024.idx"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "6d864ffd926e13772abf01477126ec9a846b42b0e69e305a4ce18e24c86e9b6e",
+   "source": "aws",
+   "status": 200,
+   "target_lines": [
+    "588:416080282:d=2026120700:UGRD:10 m above ground:24 hour fcst:",
+    "589:417037586:d=2026120700:VGRD:10 m above ground:24 hour fcst:",
+    "653:456038046:d=2026120700:DSWRF:surface:18-24 hour ave fcst:",
+    "689:490115568:d=2026120700:UGRD:100 m above ground:24 hour fcst:",
+    "690:490698803:d=2026120700:VGRD:100 m above ground:24 hour fcst:"
+   ]
+  },
+  {
+   "body": null,
+   "bytes": 907815,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f024-dswrf",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.02,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:58:15Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     456038046,
+     456945860
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f024"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "678ab2711a1149402dcf96f941f07edbdca30d7065f742c8fb473a88fbb1e35c",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 957304,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f024-u10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:58:15Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     416080282,
+     417037585
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f024"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "0bf568b83a4d06c8762f1155c0aff41790da0beb6d8718b1917d2946429e18ca",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 583235,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f024-u100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:58:15Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     490115568,
+     490698802
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f024"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "fa7f8fda0fab1690514abdd782700e1c2d03b251ec5c0b0afe1959ea93f35d8f",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 938571,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f024-v10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:58:15Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     417037586,
+     417976156
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f024"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "40857c05cfe8f0cec6787cbe5e51cb87864f92f4c093fed33970461af7b089ed",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 578284,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f024-v100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:58:15Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     490698803,
+     491277086
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f024"
+   },
+   "retrieved_utc": "2026-12-07T04:31:52Z",
+   "sha256": "ab807aa4cd31ec8dde57b25f7915c36361e00dfe8fba3727d984c7e7cd88300d",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": "bodies/1c20081d3a37599987e9c79b28cca483fe94bc8253ed1262aab65fd855d194c3.gz",
+   "bytes": 41252,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-index-f027",
+   "input": "gfs_index",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:43:58Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f027.idx"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "1c20081d3a37599987e9c79b28cca483fe94bc8253ed1262aab65fd855d194c3",
+   "source": "aws",
+   "status": 200,
+   "target_lines": [
+    "588:414165906:d=2026120700:UGRD:10 m above ground:27 hour fcst:",
+    "589:415120973:d=2026120700:VGRD:10 m above ground:27 hour fcst:",
+    "653:453411394:d=2026120700:DSWRF:surface:24-27 hour ave fcst:",
+    "689:487236526:d=2026120700:UGRD:100 m above ground:27 hour fcst:",
+    "690:487813526:d=2026120700:VGRD:100 m above ground:27 hour fcst:"
+   ]
+  },
+  {
+   "body": null,
+   "bytes": 804259,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f027-dswrf",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.02,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:43:48Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     453411394,
+     454215652
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f027"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "04d734330862f72f9ee6ce504e9c343d3a41e19e43316be32401ad0090854c58",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 955067,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f027-u10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:43:48Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     414165906,
+     415120972
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f027"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "7b70e5b1bab0a2415bc5051f53db935491eaea9025569815227791403407838e",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 577000,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f027-u100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:43:48Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     487236526,
+     487813525
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f027"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "74e2af4120e519ec950204d9ff20974ae41260516e6badd7b8102b9261190bbf",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 937399,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f027-v10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:43:48Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     415120973,
+     416058371
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f027"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "1a54a6e3107a7aa3acab7e4b43c9a8212315d8b47b3b515c9b738918b387290a",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 576091,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f027-v100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:43:48Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     487813526,
+     488389616
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f027"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "2c0d3144953c7609317f6c570d315136eae8a8d51ea0515f7c5d3eec78925bcc",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": "bodies/86c14d601de46933e72597d967bb5822ec5117a37db571b5be2b5382eaa06919.gz",
+   "bytes": 41253,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-index-f030",
+   "input": "gfs_index",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:59:28Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f030.idx"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "86c14d601de46933e72597d967bb5822ec5117a37db571b5be2b5382eaa06919",
+   "source": "aws",
+   "status": 200,
+   "target_lines": [
+    "588:412090845:d=2026120700:UGRD:10 m above ground:30 hour fcst:",
+    "589:413049756:d=2026120700:VGRD:10 m above ground:30 hour fcst:",
+    "653:452766577:d=2026120700:DSWRF:surface:24-30 hour ave fcst:",
+    "689:486790510:d=2026120700:UGRD:100 m above ground:30 hour fcst:",
+    "690:487375712:d=2026120700:VGRD:100 m above ground:30 hour fcst:"
+   ]
+  },
+  {
+   "body": null,
+   "bytes": 898955,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f030-dswrf",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.02,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:59:17Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     452766577,
+     453665531
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f030"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "e785afb7f8b06dc14f3ff76c83c2b8168548f9f98e7820ab9659d38f453956eb",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 958911,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f030-u10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:59:17Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     412090845,
+     413049755
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f030"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "d6cbb82840562087f45a3be459f31389d87fbc232f39fccaf3601dc629db98fa",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 585202,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f030-u100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:59:17Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     486790510,
+     487375711
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f030"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "c53614bfce5bb64b7f39eae6b566f7db1be0ddf473d712aa65eef50eb9dce3ab",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 937885,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f030-v10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:59:17Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     413049756,
+     413987640
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f030"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "21b2d7ef1494829aa2a4a256f76b0de006bd5dd8ae342949e6267aa34c4eae28",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 576618,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f030-v100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:59:17Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     487375712,
+     487952329
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f030"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "faf0ea9573457510f90c53f7e95d0da52b7fb1732c6085d89e5a305e06aa03d1",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": "bodies/834e3969b690d5ba223370070f5c4fac18b78faba0340814645b399f68419822.gz",
+   "bytes": 41252,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-index-f033",
+   "input": "gfs_index",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:45:32Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f033.idx"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "834e3969b690d5ba223370070f5c4fac18b78faba0340814645b399f68419822",
+   "source": "aws",
+   "status": 200,
+   "target_lines": [
+    "588:414490148:d=2026120700:UGRD:10 m above ground:33 hour fcst:",
+    "589:415450131:d=2026120700:VGRD:10 m above ground:33 hour fcst:",
+    "653:453606508:d=2026120700:DSWRF:surface:30-33 hour ave fcst:",
+    "689:486772818:d=2026120700:UGRD:100 m above ground:33 hour fcst:",
+    "690:487359132:d=2026120700:VGRD:100 m above ground:33 hour fcst:"
+   ]
+  },
+  {
+   "body": null,
+   "bytes": 803587,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f033-dswrf",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.02,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:45:22Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     453606508,
+     454410094
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f033"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "3af0c60e9a9c8f0ae2de1c16f26f49261c3224aa1e73cd5ba1ca5e09cd42ffe5",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 959983,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f033-u10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:45:22Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     414490148,
+     415450130
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f033"
+   },
+   "retrieved_utc": "2026-12-07T04:31:53Z",
+   "sha256": "a4de1bcccd123e6574fa8a74fc57ae579b3cc3d83af556da5db0bc287256de8e",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 586314,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f033-u100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:45:22Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     486772818,
+     487359131
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f033"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "ebf4f8ce5b2e1f747e427bd204302dd80ecff7eb9a92e0c0665244e7348993e5",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 938589,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f033-v10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:45:22Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     415450131,
+     416388719
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f033"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "fe2cbdf98daa17abd88033893113e5805ea454088ff4884c976a441d6c17c3b5",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 577244,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f033-v100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:45:22Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     487359132,
+     487936375
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f033"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "efc9e1791dca7c000d8e2f871bcb9eb2a2f356a40e61b1255c66821289125ffb",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": "bodies/187c749e3afb6ef00145e30c6715cd85883ce384e9dc1e2127323a0291a8c3b7.gz",
+   "bytes": 41253,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-index-f036",
+   "input": "gfs_index",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:11Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f036.idx"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "187c749e3afb6ef00145e30c6715cd85883ce384e9dc1e2127323a0291a8c3b7",
+   "source": "aws",
+   "status": 200,
+   "target_lines": [
+    "588:417071432:d=2026120700:UGRD:10 m above ground:36 hour fcst:",
+    "589:418032894:d=2026120700:VGRD:10 m above ground:36 hour fcst:",
+    "653:457429589:d=2026120700:DSWRF:surface:30-36 hour ave fcst:",
+    "689:490740819:d=2026120700:UGRD:100 m above ground:36 hour fcst:",
+    "690:491326984:d=2026120700:VGRD:100 m above ground:36 hour fcst:"
+   ]
+  },
+  {
+   "body": null,
+   "bytes": 908343,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f036-dswrf",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.02,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:46:59Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     457429589,
+     458337931
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f036"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "b9f5a21e5d62029fb13aa576e4b45410e48f7090fdf6edd32ff24505b2018525",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 961462,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f036-u10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:46:59Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     417071432,
+     418032893
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f036"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "8b493b876ce21a4e210fc1429deec4309ac81a915c21c37edb05ea4ce03970aa",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 586165,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f036-u100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:46:59Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     490740819,
+     491326983
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f036"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "6567e48ad2d9b58f38ab51c8a58213455acaa0ed3102ad1e633938ba382c577a",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 939390,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f036-v10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:46:59Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     418032894,
+     418972283
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f036"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "0b45ef5490769d57da445e503d6a58a7e73216e6482bc86d5c4ce1c952f78702",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 577617,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f036-v100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:46:59Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     491326984,
+     491904600
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f036"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "cf5a9e4100fb97de8fcbd4f97861822e2f746f7768af1bbfd8560142618a1a62",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": "bodies/57631cd7a5477a9fcca03780cc3b4057a7a695a9cd1c080b357c689dae545e5c.gz",
+   "bytes": 41256,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-index-f039",
+   "input": "gfs_index",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:40Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f039.idx"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "57631cd7a5477a9fcca03780cc3b4057a7a695a9cd1c080b357c689dae545e5c",
+   "source": "aws",
+   "status": 200,
+   "target_lines": [
+    "588:415753650:d=2026120700:UGRD:10 m above ground:39 hour fcst:",
+    "589:416712409:d=2026120700:VGRD:10 m above ground:39 hour fcst:",
+    "653:455524312:d=2026120700:DSWRF:surface:36-39 hour ave fcst:",
+    "689:487868235:d=2026120700:UGRD:100 m above ground:39 hour fcst:",
+    "690:488452334:d=2026120700:VGRD:100 m above ground:39 hour fcst:"
+   ]
+  },
+  {
+   "body": null,
+   "bytes": 817011,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f039-dswrf",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.02,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:28Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     455524312,
+     456341322
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f039"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "faf5385b09309270ada1a0f0bb32be9f42f4d11f98da36317041c3359f9aaf5b",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 958759,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f039-u10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:28Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     415753650,
+     416712408
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f039"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "c700e2c6e908b2435ed286d129e8be865bcc5c7ca73c6165fffd105034f93500",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 584099,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f039-u100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:28Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     487868235,
+     488452333
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f039"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "38da48245f79ecf10a8b4f3d23e4d24ec3a8535aa7d3f5e2294e09c71483ce9b",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 941213,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f039-v10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:28Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     416712409,
+     417653621
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f039"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "94a234d853c9a66d69e5e6e8179882dd66437a751fe4575a5d3419d453765379",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 579908,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f039-v100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:28Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     488452334,
+     489032241
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f039"
+   },
+   "retrieved_utc": "2026-12-07T04:31:54Z",
+   "sha256": "5690444454accae708f32cb5184ad3cb12a564cd242fd71fd22c731f174276b2",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": "bodies/7f7aed990d1694ccc25eb447e96b6265600f133f0142e936a1405ac8c9cab913.gz",
+   "bytes": 41254,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-index-f042",
+   "input": "gfs_index",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:47Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f042.idx"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "7f7aed990d1694ccc25eb447e96b6265600f133f0142e936a1405ac8c9cab913",
+   "source": "aws",
+   "status": 200,
+   "target_lines": [
+    "588:414270276:d=2026120700:UGRD:10 m above ground:42 hour fcst:",
+    "589:415231889:d=2026120700:VGRD:10 m above ground:42 hour fcst:",
+    "653:454949342:d=2026120700:DSWRF:surface:36-42 hour ave fcst:",
+    "689:487516133:d=2026120700:UGRD:100 m above ground:42 hour fcst:",
+    "690:488104766:d=2026120700:VGRD:100 m above ground:42 hour fcst:"
+   ]
+  },
+  {
+   "body": null,
+   "bytes": 915099,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f042-dswrf",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.02,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:36Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     454949342,
+     455864440
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f042"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "6edfc374a465ca5613b577912599aa2282f9626af2aa259059654033675445bf",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 961613,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f042-u10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:36Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     414270276,
+     415231888
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f042"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "8069b0f770a8859d1b1a308bf8796011e78b6d874e3261769db218773898016a",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 588633,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f042-u100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:36Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     487516133,
+     488104765
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f042"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "b627a465d57f71ead8892c61f59e901911696b91effbed00f98a183ce5ee112c",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 941417,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f042-v10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:36Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     415231889,
+     416173305
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f042"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "c0c185ba3fd21dc2da6bf6f7443629733fd9b88818c30f4b769517a2bf9cc129",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 581454,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f042-v100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:47:36Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     488104766,
+     488686219
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f042"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "5282482713266981b37b12f43974cfd07d830a1c267db57ed55f8f49155eb3a8",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": "bodies/3a297cae0bafcc20fc4d73d3381ebc9189382441f4dff1c33b53b1138a7ffa4a.gz",
+   "bytes": 41253,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-index-f045",
+   "input": "gfs_index",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:54:13Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f045.idx"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "3a297cae0bafcc20fc4d73d3381ebc9189382441f4dff1c33b53b1138a7ffa4a",
+   "source": "aws",
+   "status": 200,
+   "target_lines": [
+    "588:411787865:d=2026120700:UGRD:10 m above ground:45 hour fcst:",
+    "589:412747903:d=2026120700:VGRD:10 m above ground:45 hour fcst:",
+    "653:450488236:d=2026120700:DSWRF:surface:42-45 hour ave fcst:",
+    "689:483649348:d=2026120700:UGRD:100 m above ground:45 hour fcst:",
+    "690:484235901:d=2026120700:VGRD:100 m above ground:45 hour fcst:"
+   ]
+  },
+  {
+   "body": null,
+   "bytes": 819142,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f045-dswrf",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.02,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:54:02Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     450488236,
+     451307377
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f045"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "c53c3abeb116940a81d0122969982803e4c5debf21ea402be163c572beeb39e4",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 960038,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f045-u10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:54:02Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     411787865,
+     412747902
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f045"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "9766104359fbc4ec95e220c0e8eaaea5da7f8eb4be6de61f268e85b7c5b03e49",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 586553,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f045-u100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:54:02Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     483649348,
+     484235900
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f045"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "81470fec076cfcba5a9b69299959d6d99e99e86ee3cf89c98cd230af9024d867",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 939990,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f045-v10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:54:02Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     412747903,
+     413687892
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f045"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "b5b7a422b12d54614b471a5d3e54bd1e39b81a587218f5fe5424ef2c3fee2326",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 580274,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f045-v100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:54:02Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     484235901,
+     484816174
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f045"
+   },
+   "retrieved_utc": "2026-12-07T04:31:55Z",
+   "sha256": "04fa31ca938cfbe473aac78580beb72bdd16f6bd5fa5e03ffad14e600c7b3c87",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": "bodies/12bc03f1045e7638a13fab5e7b250c5a16800b49c324d0e235f591427abe1a14.gz",
+   "bytes": 41249,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-index-f048",
+   "input": "gfs_index",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "provenance": "live",
+   "publication": {
+    "index": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:51:21Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": null,
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f048.idx"
+   },
+   "retrieved_utc": "2026-12-07T04:31:56Z",
+   "sha256": "12bc03f1045e7638a13fab5e7b250c5a16800b49c324d0e235f591427abe1a14",
+   "source": "aws",
+   "status": 200,
+   "target_lines": [
+    "588:409682800:d=2026120700:UGRD:10 m above ground:48 hour fcst:",
+    "589:410640456:d=2026120700:VGRD:10 m above ground:48 hour fcst:",
+    "653:449454769:d=2026120700:DSWRF:surface:42-48 hour ave fcst:",
+    "689:481882895:d=2026120700:UGRD:100 m above ground:48 hour fcst:",
+    "690:482463098:d=2026120700:VGRD:100 m above ground:48 hour fcst:"
+   ]
+  },
+  {
+   "body": null,
+   "bytes": 908010,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f048-dswrf",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.02,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:51:10Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     449454769,
+     450362778
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f048"
+   },
+   "retrieved_utc": "2026-12-07T04:31:56Z",
+   "sha256": "f89593ccb6277a537d5da11127f4571151f8d23444001c33b217300193a3ac0b",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 957656,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f048-u10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:51:10Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     409682800,
+     410640455
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f048"
+   },
+   "retrieved_utc": "2026-12-07T04:31:56Z",
+   "sha256": "7df154d164d7beb281bb922718409d8539dd2036cd6a5c1f6ba14d80b7138b3a",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 580203,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f048-u100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:51:10Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     481882895,
+     482463097
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f048"
+   },
+   "retrieved_utc": "2026-12-07T04:31:56Z",
+   "sha256": "e47bcc3e6b3d09d62d6359daa9ab2f61a16b9e0e8eac4775fc59d43c75546a3d",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 936673,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f048-v10",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.01,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:51:10Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     410640456,
+     411577128
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f048"
+   },
+   "retrieved_utc": "2026-12-07T04:31:56Z",
+   "sha256": "a27425799296312ef93f6c58e30d0fb2527de04b77bdcb286b800c094abb77b2",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 577659,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "id": "gfs-message-f048-v100",
+   "input": "gfs_message",
+   "local_only": true,
+   "note": "raw GRIB2 message kept outside the archive; hash and size only",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "packing_quantum": 0.1,
+   "provenance": "live",
+   "publication": {
+    "object": {
+     "basis": "AWS LastModified (ListObjectsV2)",
+     "basis_id": "aws_last_modified",
+     "utc": "2026-12-07T03:51:10Z"
+    }
+   },
+   "request": {
+    "credential_variable": null,
+    "headers": {},
+    "method": "GET",
+    "params": {},
+    "range": [
+     482463098,
+     483040756
+    ],
+    "scope": [
+     "gfs"
+    ],
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261207/00/atmos/gfs.t00z.pgrb2.0p25.f048"
+   },
+   "retrieved_utc": "2026-12-07T04:31:56Z",
+   "sha256": "5ad45d9a06a4d030808830a273591708c565ef457da1b600b45855d26574f813",
+   "source": "aws",
+   "status": 206
+  },
+  {
+   "body": null,
+   "bytes": 138628,
+   "checks": {
+    "decoded": true,
+    "listed": 20,
+    "messages": 50,
+    "version": "v16"
+   },
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": null,
+   "files": {
+    "gfs/runs/2026-12-07.json": {
+     "bytes": 97549,
+     "sha256": "edd58604518684a5e1ad2d5f99c88d0639ecc2f99cd5f0bae330d268d806e7be"
+    },
+    "gfs/runs/2026-12-07.npz": {
+     "bytes": 138628,
+     "sha256": "40f4ae1e3e1c597ae0b931d1a5a1d11bbdfd1a5e74d54f94c4755d3ceb58b12a"
+    }
+   },
+   "id": "gfs-run-2026-12-07",
+   "input": "gfs_run",
+   "note": "",
+   "origin": "GFS client retrieval (listing, index, byte ranges) and CP-20 decoder",
+   "problems": [],
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "AWS LastModified of the run's 10 objects and 10 indexes (ruling 4's criterion)",
+     "basis_id": "aws_last_modified",
+     "evidence": {
+      "objects_listed": 20
+     },
+     "utc": "2026-12-07T03:59:28Z"
+    }
+   },
+   "request": {
+    "fields": 5,
+    "leads": [
+     21,
+     48
+    ],
+    "run": "2026-12-07"
+   },
+   "retrieved_utc": "2026-12-07T04:31:56Z",
+   "run": "2026-12-07",
+   "sha256": "40f4ae1e3e1c597ae0b931d1a5a1d11bbdfd1a5e74d54f94c4755d3ceb58b12a",
+   "source": "aws",
+   "status": null
+  },
+  {
+   "body": "bodies/ece2d69f5cbafd2f0d10cfd54fa5ed5ab90c0442b66aa2270d609b0f1071d436.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T04:37:16Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T043657Zn0075",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T04:37:16Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T04:37:16Z",
+   "role": "document",
+   "sha256": "ece2d69f5cbafd2f0d10cfd54fa5ed5ab90c0442b66aa2270d609b0f1071d436",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/f3eb403905b4881a44122cecc2bf20621306d90777f176c9a810976d43a90cad.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T04:42:30Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T044216Zn0076",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T04:42:30Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T04:42:30Z",
+   "role": "document",
+   "sha256": "f3eb403905b4881a44122cecc2bf20621306d90777f176c9a810976d43a90cad",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/c590f9784f2110ee45bba6ca3ad0c8ec45d99deae1ae805a58fff39da712db99.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T04:47:43Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T044730Zn0077",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T04:47:43Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T04:47:43Z",
+   "role": "document",
+   "sha256": "c590f9784f2110ee45bba6ca3ad0c8ec45d99deae1ae805a58fff39da712db99",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/d24bdd99f7ba77ad3d243d86757045ea53438d7f6fb351e04fa4df6d3a6be12b.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T04:52:55Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T045243Zn0078",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T04:52:55Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T04:52:55Z",
+   "role": "document",
+   "sha256": "d24bdd99f7ba77ad3d243d86757045ea53438d7f6fb351e04fa4df6d3a6be12b",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/0ddb12b764b35ae21216aa985f79aa343649c5dbcb891b2d814f09fe151a9d08.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T04:58:08Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T045755Zn0079",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T04:58:08Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T04:58:08Z",
+   "role": "document",
+   "sha256": "0ddb12b764b35ae21216aa985f79aa343649c5dbcb891b2d814f09fe151a9d08",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/1856e7c979853826d54adca776d73d36e704ee989a321d55330392a27a965739.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:03:42Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T050308Zn0080",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:03:42Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:03:42Z",
+   "role": "document",
+   "sha256": "1856e7c979853826d54adca776d73d36e704ee989a321d55330392a27a965739",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/57afc1f9a64a7ad46faa46dd9cede91d50c1541799794d5ce334d82c13efab3c.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:08:49Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T050843Zn0081",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:08:49Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:08:49Z",
+   "role": "document",
+   "sha256": "57afc1f9a64a7ad46faa46dd9cede91d50c1541799794d5ce334d82c13efab3c",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/393e77f91e42a17d88e5689d8e5281e4849368eef2edd4ece2cf4c3f487342b5.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:14:11Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T051349Zn0082",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:14:11Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:14:11Z",
+   "role": "document",
+   "sha256": "393e77f91e42a17d88e5689d8e5281e4849368eef2edd4ece2cf4c3f487342b5",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/86d72442aa750a7a7bbfbdbe7f5718c0723094d4bd2701801df10b25cd0a6324.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:19:24Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T051911Zn0083",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:19:24Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:19:24Z",
+   "role": "document",
+   "sha256": "86d72442aa750a7a7bbfbdbe7f5718c0723094d4bd2701801df10b25cd0a6324",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/de531ddf5956540b30c04c020a2004ad15805cf6b0351995cb84710a50ea0854.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:24:28Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T052424Zn0084",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:24:28Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:24:28Z",
+   "role": "document",
+   "sha256": "de531ddf5956540b30c04c020a2004ad15805cf6b0351995cb84710a50ea0854",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/259baa0d8e5b705b2b09562bb0e6e6045116e2118692d8e793d4747f6f133908.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:29:37Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T052928Zn0085",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:29:37Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:29:37Z",
+   "role": "document",
+   "sha256": "259baa0d8e5b705b2b09562bb0e6e6045116e2118692d8e793d4747f6f133908",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/148b5b24a822d200ae63eb70a592173aea9eea6d6ea42fbc77bf8b87f6ef96cc.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:34:50Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T053437Zn0086",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:34:50Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:34:50Z",
+   "role": "document",
+   "sha256": "148b5b24a822d200ae63eb70a592173aea9eea6d6ea42fbc77bf8b87f6ef96cc",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/c2f2cf6a9cbc3df18d0d3a0cdca2f7554407855d1468f13c503e072d6e331795.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:39:51Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T053951Zn0087",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:39:51Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:39:51Z",
+   "role": "document",
+   "sha256": "c2f2cf6a9cbc3df18d0d3a0cdca2f7554407855d1468f13c503e072d6e331795",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/38170826bc3d3d99f10c25de445667f2093ea5d49f044576665e9793ccb2179b.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:44:52Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T054451Zn0088",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:44:52Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:44:52Z",
+   "role": "document",
+   "sha256": "38170826bc3d3d99f10c25de445667f2093ea5d49f044576665e9793ccb2179b",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/25c89884631aa6c15a06dd3519bb265897b3544f4114348db9bd9139cea6f1bc.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:49:56Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T054953Zn0089",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:49:56Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:49:56Z",
+   "role": "document",
+   "sha256": "25c89884631aa6c15a06dd3519bb265897b3544f4114348db9bd9139cea6f1bc",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/5d09c9b90a0139688396389a33e26ddaf2e16746a2daf8cb8efb044d56006407.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T05:55:01Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T055456Zn0090",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T05:55:01Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T05:55:01Z",
+   "role": "document",
+   "sha256": "5d09c9b90a0139688396389a33e26ddaf2e16746a2daf8cb8efb044d56006407",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/ea0a7e5ec16a6b300943a39428468c1b8c15325d28d892074276b9f98addaf73.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:00:18Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T060001Zn0091",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:00:18Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:00:18Z",
+   "role": "document",
+   "sha256": "ea0a7e5ec16a6b300943a39428468c1b8c15325d28d892074276b9f98addaf73",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/03c5db7a82b4cc8fff8b080e18fc64725c62ed40b0eb860cf89506825afeab9b.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:05:34Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T060518Zn0092",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:05:34Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:05:34Z",
+   "role": "document",
+   "sha256": "03c5db7a82b4cc8fff8b080e18fc64725c62ed40b0eb860cf89506825afeab9b",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/9887a2a5a27a482595c6682fff2f58c1b474b4fa32f7496c313ca089c9ffdd10.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:10:46Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T061034Zn0093",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:10:46Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:10:46Z",
+   "role": "document",
+   "sha256": "9887a2a5a27a482595c6682fff2f58c1b474b4fa32f7496c313ca089c9ffdd10",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/a4ea7f21e9f03e697d37a2f76fde9fc50df6c6bb3ff043fd33b0e50d30f03708.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:16:02Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T061546Zn0094",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:16:02Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:16:02Z",
+   "role": "document",
+   "sha256": "a4ea7f21e9f03e697d37a2f76fde9fc50df6c6bb3ff043fd33b0e50d30f03708",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/262773ffdbe1cd4df90eff956c217fa073e18a5e5002f1ac99b3d297be8a7b5e.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:21:16Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T062102Zn0095",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:21:16Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:21:16Z",
+   "role": "document",
+   "sha256": "262773ffdbe1cd4df90eff956c217fa073e18a5e5002f1ac99b3d297be8a7b5e",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/7ab6b7ef5b04ea91987420f8c94e9728dba05eebd5923a58d15cf5e416f810d7.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:26:31Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T062617Zn0096",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:26:31Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:26:31Z",
+   "role": "document",
+   "sha256": "7ab6b7ef5b04ea91987420f8c94e9728dba05eebd5923a58d15cf5e416f810d7",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/20fe6ffb7d80ad791ff1c7578bc5fb0c0e9d7347d51ef535b7b8f06d192ae623.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:31:47Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T063131Zn0097",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:31:47Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:31:47Z",
+   "role": "document",
+   "sha256": "20fe6ffb7d80ad791ff1c7578bc5fb0c0e9d7347d51ef535b7b8f06d192ae623",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/1e794b8a4feed3fa439434d36acdf10a0db74151e10db0a6b7b1afed33587541.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:36:54Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T063647Zn0098",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:36:54Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:36:54Z",
+   "role": "document",
+   "sha256": "1e794b8a4feed3fa439434d36acdf10a0db74151e10db0a6b7b1afed33587541",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/7042a1009a68b80f4076fd24e4f888d46df20edab71ff1e9a684eee730e0658c.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:42:04Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T064155Zn0099",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:42:04Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:42:06Z",
+   "role": "document",
+   "sha256": "7042a1009a68b80f4076fd24e4f888d46df20edab71ff1e9a684eee730e0658c",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/af6c839650371c955c5ae3075ef9d77297b18b1a6b602a62743a7894d2f5de53.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:47:20Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T064707Zn0100",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:47:20Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:47:20Z",
+   "role": "document",
+   "sha256": "af6c839650371c955c5ae3075ef9d77297b18b1a6b602a62743a7894d2f5de53",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/a5598e13e711404d18b12b9f6b96d7d131d1b923c360ae3803355cb09fff1322.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:52:32Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T065220Zn0101",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:52:32Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:52:32Z",
+   "role": "document",
+   "sha256": "a5598e13e711404d18b12b9f6b96d7d131d1b923c360ae3803355cb09fff1322",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/6791cb8e3ca9d771611bf56359fc4aa6a131ebcade4c36460a9e7d00b0a1f963.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T06:57:41Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T065732Zn0102",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T06:57:41Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T06:57:41Z",
+   "role": "document",
+   "sha256": "6791cb8e3ca9d771611bf56359fc4aa6a131ebcade4c36460a9e7d00b0a1f963",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/e0e6a3f559c261cd1adb24681d4a4a7213d588677ff1467810bed3a8453d6621.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:03:14Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T070241Zn0103",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:03:14Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:03:14Z",
+   "role": "document",
+   "sha256": "e0e6a3f559c261cd1adb24681d4a4a7213d588677ff1467810bed3a8453d6621",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/57945b10601722dbf5a4e2f15d56fbc31487b1351ff8e005f2cb625b21aa2167.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:08:29Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T070814Zn0104",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:08:29Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:08:29Z",
+   "role": "document",
+   "sha256": "57945b10601722dbf5a4e2f15d56fbc31487b1351ff8e005f2cb625b21aa2167",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/21c6225cb5b17661975b84011867e3e83126c0ec2d702f3d977b1449049580a7.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:13:39Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T071329Zn0105",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:13:39Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:13:39Z",
+   "role": "document",
+   "sha256": "21c6225cb5b17661975b84011867e3e83126c0ec2d702f3d977b1449049580a7",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/9dbbd3d1da90160ff00b6f8c9502235be7754c1e984f8a8b11a9f5c1d62bba90.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:18:49Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T071839Zn0106",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:18:49Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:18:49Z",
+   "role": "document",
+   "sha256": "9dbbd3d1da90160ff00b6f8c9502235be7754c1e984f8a8b11a9f5c1d62bba90",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/d6c343ce1074a7f5a7fc0fb9d7614a47ed9273669a25b184b3daff2656f9e7b1.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:24:00Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T072350Zn0107",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:24:00Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:24:00Z",
+   "role": "document",
+   "sha256": "d6c343ce1074a7f5a7fc0fb9d7614a47ed9273669a25b184b3daff2656f9e7b1",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/a550932cd0f2ac8d7667d86f9ce08e1446be1d87d1599865c6fa7c2ef3bf85b5.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:29:04Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T072900Zn0108",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:29:04Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:29:04Z",
+   "role": "document",
+   "sha256": "a550932cd0f2ac8d7667d86f9ce08e1446be1d87d1599865c6fa7c2ef3bf85b5",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/6864a0049830bad20948e17ea64b5c5dca65ce12d001b4c804cf9cfabb27fbb8.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:34:15Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T073405Zn0109",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:34:15Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:34:15Z",
+   "role": "document",
+   "sha256": "6864a0049830bad20948e17ea64b5c5dca65ce12d001b4c804cf9cfabb27fbb8",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/8d5c274edd9c6e5f828e250ff868f52e1a3cc708db3b048a687a04710eeddf47.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:39:20Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T073915Zn0110",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:39:20Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:39:20Z",
+   "role": "document",
+   "sha256": "8d5c274edd9c6e5f828e250ff868f52e1a3cc708db3b048a687a04710eeddf47",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/18ad0f0fadc8d1d4e72b708efbb80f051784e5ceace99bff0f88cc4652af46d7.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:44:22Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T074420Zn0111",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:44:22Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:44:22Z",
+   "role": "document",
+   "sha256": "18ad0f0fadc8d1d4e72b708efbb80f051784e5ceace99bff0f88cc4652af46d7",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/e7c9655bae44f66993c36fcb0129a02f39159c75939f135199809215e7ee8694.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:49:26Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T074922Zn0112",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:49:26Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:49:26Z",
+   "role": "document",
+   "sha256": "e7c9655bae44f66993c36fcb0129a02f39159c75939f135199809215e7ee8694",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/7c97bee7f81d69b14a9bdef12db301e8f297877bee22613d4b5926d6fa114714.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:54:34Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T075426Zn0113",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:54:34Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:54:34Z",
+   "role": "document",
+   "sha256": "7c97bee7f81d69b14a9bdef12db301e8f297877bee22613d4b5926d6fa114714",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/e237b58e13ca4875782e0d4b077d7da23a334e9b69cad4cc21310bc5e2a5b377.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T07:59:37Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T075935Zn0114",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T07:59:37Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T07:59:37Z",
+   "role": "document",
+   "sha256": "e237b58e13ca4875782e0d4b077d7da23a334e9b69cad4cc21310bc5e2a5b377",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/3ece39c00abedbf0ab3878ab9edacd191426669334142a81dc347d426d962894.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:04:43Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T080438Zn0115",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:04:43Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:04:43Z",
+   "role": "document",
+   "sha256": "3ece39c00abedbf0ab3878ab9edacd191426669334142a81dc347d426d962894",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/63c4978738ccc5183f9b2ea61430de9e4e7dc72299dd7bb6b95fc5b83ef8615f.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:09:56Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T080943Zn0116",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:09:56Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:09:56Z",
+   "role": "document",
+   "sha256": "63c4978738ccc5183f9b2ea61430de9e4e7dc72299dd7bb6b95fc5b83ef8615f",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/420ecf8c73a5fa4ea441cea5ef1c04c203cc989c8b10844f0212999a7af9c6d2.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:15:08Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T081456Zn0117",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:15:08Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:15:08Z",
+   "role": "document",
+   "sha256": "420ecf8c73a5fa4ea441cea5ef1c04c203cc989c8b10844f0212999a7af9c6d2",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/3404be9f03828af14f213c99795fac69f03db28bc414dbab002f38c3a10fae41.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:20:26Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T082008Zn0118",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:20:26Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:20:26Z",
+   "role": "document",
+   "sha256": "3404be9f03828af14f213c99795fac69f03db28bc414dbab002f38c3a10fae41",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/6736ec9a0b962718e7506b86041b26e05b33cc636a6236bd39374833864ce6ca.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:25:29Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T082526Zn0119",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:25:29Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:25:29Z",
+   "role": "document",
+   "sha256": "6736ec9a0b962718e7506b86041b26e05b33cc636a6236bd39374833864ce6ca",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/3f3ad077d5b34a42456ef45fd8330127dccba0b00dda36593a0ea4c9463a6ea2.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:30:47Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T083029Zn0120",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:30:47Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:30:47Z",
+   "role": "document",
+   "sha256": "3f3ad077d5b34a42456ef45fd8330127dccba0b00dda36593a0ea4c9463a6ea2",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/c968967b1bf499001a9baf99cac19dc6ca551da8d58054f6377154476d4a6fb1.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:35:59Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T083548Zn0121",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:35:59Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:35:59Z",
+   "role": "document",
+   "sha256": "c968967b1bf499001a9baf99cac19dc6ca551da8d58054f6377154476d4a6fb1",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/facd6f3e6a85b3325b21d7a0cdc96eda267c8055afe703e9a047fb157ba569d3.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:41:09Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T084059Zn0122",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:41:09Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:41:09Z",
+   "role": "document",
+   "sha256": "facd6f3e6a85b3325b21d7a0cdc96eda267c8055afe703e9a047fb157ba569d3",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/3fabcbc50034651756378513163c654b462919b4d11d71dc5487746fda86f494.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:46:18Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T084609Zn0123",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:46:18Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:46:18Z",
+   "role": "document",
+   "sha256": "3fabcbc50034651756378513163c654b462919b4d11d71dc5487746fda86f494",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/fdeac490c74dd3f2499f8b6b2409c06dda83ce9ad18cd90dbac9152f06f3a640.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:51:29Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T085118Zn0124",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:51:29Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:51:29Z",
+   "role": "document",
+   "sha256": "fdeac490c74dd3f2499f8b6b2409c06dda83ce9ad18cd90dbac9152f06f3a640",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/63a3ec76ca6826fd7ed7f7a0cb39136c343685ff403a46a44f2c6b8b13941245.gz",
+   "bytes": 963,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T08:56:33Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T085630Zn0125",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T08:56:33Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T08:56:33Z",
+   "role": "document",
+   "sha256": "63a3ec76ca6826fd7ed7f7a0cb39136c343685ff403a46a44f2c6b8b13941245",
+   "source": "entsoe",
+   "status": 200
+  },
+  {
+   "body": "bodies/fb1201bbca1a12f5ba7affcd4c56309feab272781cf4c8c360aae214a2acbe6f.gz",
+   "bytes": 13608,
+   "covers": [
+    "2026-12-08"
+   ],
+   "document_time_utc": "2026-12-07T09:01:43Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20261207T090133Zn0126",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2026-12-08": {
+     "basis": "the document's own creation time",
+     "basis_id": "document_time",
+     "utc": "2026-12-07T09:01:43Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202612082300",
+     "periodStart": "202612072300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2026-12-08"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2026-12-07T09:01:44Z",
+   "role": "document",
+   "sha256": "fb1201bbca1a12f5ba7affcd4c56309feab272781cf4c8c360aae214a2acbe6f",
+   "source": "entsoe",
+   "status": 200
+  }
+ ],
+ "schema": "cp18-live-archive-day-v1"
+}
