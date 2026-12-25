@@ -1,0 +1,2378 @@
+{
+ "as_of_day": "2026-12-25",
+ "run_id": "gh-51767646825-1",
+ "schema": "cp18b-daily-evaluation-v1",
+ "static_development_sha256": "040ab44e2f25ac4abbd573009c53ceec258bab5f330301e940a86b0abde83d49",
+ "windows": [
+  {
+   "evidence_class": "development rehearsal \u00b7 CP-18 dry runs on development days \u00b7 not prospective and not 4.7T",
+   "policy": "product",
+   "record": {
+    "days": [],
+    "pooled": {
+     "partial_days": 0,
+     "pending_or_unscored_days": 0,
+     "scored_days": 0,
+     "scored_hours": 0
+    },
+    "rolling": [],
+    "rolling_days": 28,
+    "schema": "cp17-evaluation-v1",
+    "tau_eur": 10.0
+   },
+   "window": "development"
+  },
+  {
+   "evidence_class": "development rehearsal \u00b7 CP-18 dry runs on development days \u00b7 not prospective and not 4.7T",
+   "policy": "B0",
+   "record": {
+    "days": [],
+    "pooled": {
+     "partial_days": 0,
+     "pending_or_unscored_days": 0,
+     "scored_days": 0,
+     "scored_hours": 0
+    },
+    "rolling": [],
+    "rolling_days": 28,
+    "schema": "cp17-evaluation-v1",
+    "tau_eur": 10.0
+   },
+   "window": "development"
+  },
+  {
+   "evidence_class": "one-shot fresh-data test (4.7T) \u00b7 not yet scored",
+   "policy": "product",
+   "record": {
+    "days": [],
+    "pooled": {
+     "partial_days": 0,
+     "pending_or_unscored_days": 0,
+     "scored_days": 0,
+     "scored_hours": 0
+    },
+    "rolling": [],
+    "rolling_days": 28,
+    "schema": "cp17-evaluation-v1",
+    "tau_eur": 10.0
+   },
+   "window": "4.7T"
+  },
+  {
+   "evidence_class": "one-shot fresh-data test (4.7T) \u00b7 not yet scored",
+   "policy": "B0",
+   "record": {
+    "days": [],
+    "pooled": {
+     "partial_days": 0,
+     "pending_or_unscored_days": 0,
+     "scored_days": 0,
+     "scored_hours": 0
+    },
+    "rolling": [],
+    "rolling_days": 28,
+    "schema": "cp17-evaluation-v1",
+    "tau_eur": 10.0
+   },
+   "window": "4.7T"
+  },
+  {
+   "evidence_class": "prospective \u00b7 evaluation in progress until CP-19",
+   "policy": "product",
+   "record": {
+    "days": [
+     {
+      "at_or_below": [
+       0,
+       6,
+       8,
+       10,
+       19,
+       23,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 11,
+       "80": 17,
+       "95": 24
+      },
+      "day": "2026-11-06",
+      "keys": 24,
+      "mae_eur": 16.314211981590848,
+      "pit_counts": [
+       0,
+       6,
+       2,
+       2,
+       9,
+       4,
+       1,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 656.016661627151,
+       "80": 1366.4756428753822,
+       "95": 2515.7353886737737
+      },
+      "wis_eur": 8.392183441298066,
+      "within_tau_hours": 6
+     },
+     {
+      "at_or_below": [
+       0,
+       4,
+       11,
+       15,
+       21,
+       22,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 10,
+       "80": 18,
+       "95": 24
+      },
+      "day": "2026-11-07",
+      "keys": 24,
+      "mae_eur": 12.825218849693847,
+      "pit_counts": [
+       0,
+       4,
+       7,
+       4,
+       6,
+       1,
+       2,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 522.8981197520275,
+       "80": 1052.257791406319,
+       "95": 1814.829777638576
+      },
+      "wis_eur": 7.163205997427137,
+      "within_tau_hours": 13
+     },
+     {
+      "at_or_below": [
+       9,
+       13,
+       17,
+       21,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 7,
+       "80": 11,
+       "95": 15
+      },
+      "day": "2026-11-08",
+      "keys": 24,
+      "mae_eur": 19.609469166526026,
+      "pit_counts": [
+       9,
+       4,
+       4,
+       4,
+       3,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 491.51227496182383,
+       "80": 998.6908807165296,
+       "95": 1727.2435606640283
+      },
+      "wis_eur": 11.767241992918784,
+      "within_tau_hours": 6
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       1,
+       14,
+       23,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 22,
+       "80": 24,
+       "95": 24
+      },
+      "day": "2026-11-14",
+      "keys": 24,
+      "mae_eur": 11.179214793555557,
+      "pit_counts": [
+       0,
+       0,
+       1,
+       13,
+       9,
+       1,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1031.2440776356143,
+       "80": 2061.9180568881384,
+       "95": 3451.147355970501
+      },
+      "wis_eur": 8.344921404253341,
+      "within_tau_hours": 11
+     },
+     {
+      "at_or_below": [
+       0,
+       2,
+       16,
+       22,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 8,
+       "80": 22,
+       "95": 24
+      },
+      "day": "2026-11-15",
+      "keys": 24,
+      "mae_eur": 30.505353274292663,
+      "pit_counts": [
+       0,
+       2,
+       14,
+       6,
+       2,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1167.5710891395954,
+       "80": 2326.3272417399075,
+       "95": 4027.095021494949
+      },
+      "wis_eur": 14.408594133557772,
+      "within_tau_hours": 3
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       0,
+       13,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 13,
+       "80": 24,
+       "95": 24
+      },
+      "day": "2026-11-16",
+      "keys": 24,
+      "mae_eur": 28.272591190961176,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       0,
+       13,
+       11,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1455.2915423567283,
+       "80": 2982.346540048539,
+       "95": 5250.569701635073
+      },
+      "wis_eur": 14.739520329536882,
+      "within_tau_hours": 0
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       5,
+       17,
+       19,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 17,
+       "80": 19,
+       "95": 24
+      },
+      "day": "2026-11-17",
+      "keys": 24,
+      "mae_eur": 14.79233246762029,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       5,
+       12,
+       2,
+       5,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 938.4454487222454,
+       "80": 1901.7701917564518,
+       "95": 3239.0362002926413
+      },
+      "wis_eur": 9.715219829667893,
+      "within_tau_hours": 9
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       6,
+       20,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 18,
+       "80": 24,
+       "95": 24
+      },
+      "day": "2026-11-18",
+      "keys": 24,
+      "mae_eur": 15.768464091929166,
+      "pit_counts": [
+       0,
+       0,
+       6,
+       14,
+       4,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 951.9227149869262,
+       "80": 1912.0466294454448,
+       "95": 3326.9468211582334
+      },
+      "wis_eur": 9.157539308494227,
+      "within_tau_hours": 11
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       6,
+       13
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 0,
+       "80": 6,
+       "95": 13
+      },
+      "day": "2026-11-19",
+      "keys": 24,
+      "mae_eur": 39.889248478007,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       6,
+       7,
+       11
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 605.2918386555557,
+       "80": 1242.5157104848067,
+       "95": 2147.739836386804
+      },
+      "wis_eur": 23.278871280584706,
+      "within_tau_hours": 1
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       4,
+       20,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 20,
+       "80": 24,
+       "95": 24
+      },
+      "day": "2026-11-20",
+      "keys": 24,
+      "mae_eur": 8.119232010212077,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       4,
+       16,
+       4,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 690.312301142312,
+       "80": 1406.0657475264725,
+       "95": 2395.268951128646
+      },
+      "wis_eur": 5.813986722221398,
+      "within_tau_hours": 17
+     },
+     {
+      "at_or_below": [
+       2,
+       14,
+       24,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 0,
+       "80": 10,
+       "95": 22
+      },
+      "day": "2026-12-15",
+      "keys": 24,
+      "mae_eur": 27.324629932153773,
+      "pit_counts": [
+       2,
+       12,
+       10,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 643.6371975364584,
+       "80": 1318.3318364074526,
+       "95": 2304.692662341724
+      },
+      "wis_eur": 13.518066788786962,
+      "within_tau_hours": 0
+     },
+     {
+      "at_or_below": [
+       1,
+       11,
+       18,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 6,
+       "80": 13,
+       "95": 23
+      },
+      "day": "2026-12-16",
+      "keys": 24,
+      "mae_eur": 18.072361320690433,
+      "pit_counts": [
+       1,
+       10,
+       7,
+       6,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 432.8777950222806,
+       "80": 889.3429588246431,
+       "95": 1580.292187318953
+      },
+      "wis_eur": 9.064261430631262,
+      "within_tau_hours": 5
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       5,
+       17,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 17,
+       "80": 24,
+       "95": 24
+      },
+      "day": "2026-12-17",
+      "keys": 24,
+      "mae_eur": 8.51093553210182,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       5,
+       12,
+       7,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 580.9290083775381,
+       "80": 1178.3932092674922,
+       "95": 2044.719471322675
+      },
+      "wis_eur": 5.1288566821108805,
+      "within_tau_hours": 15
+     },
+     {
+      "at_or_below": [
+       1,
+       16,
+       24,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 0,
+       "80": 8,
+       "95": 23
+      },
+      "day": "2026-12-18",
+      "keys": 24,
+      "mae_eur": 21.637886707046032,
+      "pit_counts": [
+       1,
+       15,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 501.6213715652658,
+       "80": 1022.9197548689692,
+       "95": 1776.4224706442624
+      },
+      "wis_eur": 10.773061803474613,
+      "within_tau_hours": 1
+     },
+     {
+      "at_or_below": [
+       0,
+       3,
+       18,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 6,
+       "80": 21,
+       "95": 24
+      },
+      "day": "2026-12-19",
+      "keys": 24,
+      "mae_eur": 16.902635115981287,
+      "pit_counts": [
+       0,
+       3,
+       15,
+       6,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 529.1463470819256,
+       "80": 1070.4077964881749,
+       "95": 1838.5695014073965
+      },
+      "wis_eur": 7.756503803262277,
+      "within_tau_hours": 6
+     },
+     {
+      "at_or_below": [
+       1,
+       10,
+       18,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 6,
+       "80": 14,
+       "95": 23
+      },
+      "day": "2026-12-22",
+      "keys": 24,
+      "mae_eur": 15.313607787623477,
+      "pit_counts": [
+       1,
+       9,
+       8,
+       6,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 545.5302981566329,
+       "80": 1116.2675518951023,
+       "95": 1961.3286214617838
+      },
+      "wis_eur": 8.238083244163805,
+      "within_tau_hours": 10
+     },
+     {
+      "at_or_below": [
+       0,
+       6,
+       9,
+       12,
+       16,
+       21,
+       21
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 7,
+       "80": 15,
+       "95": 21
+      },
+      "day": "2026-12-23",
+      "keys": 24,
+      "mae_eur": 16.020460274787194,
+      "pit_counts": [
+       0,
+       6,
+       3,
+       3,
+       4,
+       5,
+       0,
+       3
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 437.1124475089626,
+       "80": 871.9680354432076,
+       "95": 1494.3220179951795
+      },
+      "wis_eur": 7.956402553985942,
+      "within_tau_hours": 8
+     },
+     {
+      "at_or_below": [
+       0,
+       3,
+       15,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 9,
+       "80": 21,
+       "95": 24
+      },
+      "day": "2026-12-24",
+      "keys": 24,
+      "mae_eur": 25.283675006097734,
+      "pit_counts": [
+       0,
+       3,
+       12,
+       9,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 875.1991788493051,
+       "80": 1845.0150254270939,
+       "95": 3389.4893852004616
+      },
+      "wis_eur": 11.73552698658956,
+      "within_tau_hours": 2
+     },
+     {
+      "at_or_below": [
+       4,
+       13,
+       22,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 2,
+       "80": 11,
+       "95": 20
+      },
+      "day": "2026-12-25",
+      "keys": 24,
+      "mae_eur": 20.327490026640167,
+      "pit_counts": [
+       4,
+       9,
+       9,
+       2,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 443.63043796481446,
+       "80": 891.7507046567498,
+       "95": 1487.5198601485406
+      },
+      "wis_eur": 10.462950287873126,
+      "within_tau_hours": 3
+     },
+     {
+      "canonical_hours": 24,
+      "completeness": 0.0,
+      "day": "2026-12-26",
+      "keys": 24,
+      "scored": false,
+      "scored_hours": 0
+     }
+    ],
+    "pooled": {
+     "coverage": {
+      "50": {
+       "covered_hours": 179,
+       "mean_width_eur": 29.60568015579641,
+       "nominal": 0.5,
+       "scored_hours": 456,
+       "share": 0.3925438596491228
+      },
+      "80": {
+       "covered_hours": 326,
+       "mean_width_eur": 60.207919531067716,
+       "nominal": 0.8,
+       "scored_hours": 456,
+       "share": 0.7149122807017544
+      },
+      "95": {
+       "covered_hours": 424,
+       "mean_width_eur": 104.76528244053553,
+       "nominal": 0.95,
+       "scored_hours": 456,
+       "share": 0.9298245614035088
+      }
+     },
+     "mae_eur": 19.29836936881635,
+     "partial_days": 0,
+     "pending_or_unscored_days": 1,
+     "percentage": {
+      "label": "share of scored hours within \u00b110 EUR/MWh of the published price",
+      "scored_hours": 456,
+      "share": 0.27850877192982454,
+      "tau_eur": 10.0,
+      "within_hours": 127
+     },
+     "pit": [
+      {
+       "band": 0,
+       "count": 18,
+       "nominal_share": 0.025,
+       "share": 0.039473684210526314
+      },
+      {
+       "band": 1,
+       "count": 83,
+       "nominal_share": 0.075,
+       "share": 0.18201754385964913
+      },
+      {
+       "band": 2,
+       "count": 106,
+       "nominal_share": 0.15,
+       "share": 0.2324561403508772
+      },
+      {
+       "band": 3,
+       "count": 89,
+       "nominal_share": 0.25,
+       "share": 0.19517543859649122
+      },
+      {
+       "band": 4,
+       "count": 90,
+       "nominal_share": 0.25,
+       "share": 0.19736842105263158
+      },
+      {
+       "band": 5,
+       "count": 41,
+       "nominal_share": 0.15,
+       "share": 0.08991228070175439
+      },
+      {
+       "band": 6,
+       "count": 15,
+       "nominal_share": 0.075,
+       "share": 0.03289473684210526
+      },
+      {
+       "band": 7,
+       "count": 14,
+       "nominal_share": 0.025,
+       "share": 0.03070175438596491
+      }
+     ],
+     "reliability": [
+      {
+       "at_or_below": 18,
+       "level": 0.025,
+       "name": "p025",
+       "scored_hours": 456,
+       "share": 0.039473684210526314
+      },
+      {
+       "at_or_below": 101,
+       "level": 0.1,
+       "name": "p10",
+       "scored_hours": 456,
+       "share": 0.22149122807017543
+      },
+      {
+       "at_or_below": 207,
+       "level": 0.25,
+       "name": "p25",
+       "scored_hours": 456,
+       "share": 0.45394736842105265
+      },
+      {
+       "at_or_below": 296,
+       "level": 0.5,
+       "name": "p50",
+       "scored_hours": 456,
+       "share": 0.6491228070175439
+      },
+      {
+       "at_or_below": 386,
+       "level": 0.75,
+       "name": "p75",
+       "scored_hours": 456,
+       "share": 0.8464912280701754
+      },
+      {
+       "at_or_below": 427,
+       "level": 0.9,
+       "name": "p90",
+       "scored_hours": 456,
+       "share": 0.9364035087719298
+      },
+      {
+       "at_or_below": 442,
+       "level": 0.975,
+       "name": "p975",
+       "scored_hours": 456,
+       "share": 0.9692982456140351
+      }
+     ],
+     "scored_days": 19,
+     "scored_hours": 456,
+     "wis_eur": 10.390263053728349
+    },
+    "rolling": [
+     {
+      "coverage50": 0.4583333333333333,
+      "coverage80": 0.7083333333333334,
+      "coverage95": 1.0,
+      "day": "2026-11-06",
+      "scored_hours": 24,
+      "width50_eur": 27.33402756779796,
+      "width80_eur": 56.93648511980759,
+      "width95_eur": 104.82230786140724,
+      "window_days": 1,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4375,
+      "coverage80": 0.7291666666666666,
+      "coverage95": 1.0,
+      "day": "2026-11-07",
+      "scored_hours": 48,
+      "width50_eur": 24.56072461206622,
+      "width80_eur": 50.390279880868775,
+      "width95_eur": 90.22010763150729,
+      "window_days": 2,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.3888888888888889,
+      "coverage80": 0.6388888888888888,
+      "coverage95": 0.875,
+      "day": "2026-11-08",
+      "scored_hours": 72,
+      "width50_eur": 23.20037578251392,
+      "width80_eur": 47.46422659719765,
+      "width95_eur": 84.13623231911636,
+      "window_days": 3,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.5208333333333334,
+      "coverage80": 0.7291666666666666,
+      "coverage95": 0.90625,
+      "day": "2026-11-14",
+      "scored_hours": 96,
+      "width50_eur": 28.142407645589756,
+      "width80_eur": 57.076483040483005,
+      "width95_eur": 99.05162586402999,
+      "window_days": 4,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.48333333333333334,
+      "coverage80": 0.7666666666666667,
+      "coverage95": 0.925,
+      "day": "2026-11-15",
+      "scored_hours": 120,
+      "width50_eur": 32.243685192635105,
+      "width80_eur": 65.04724678021897,
+      "width95_eur": 112.80042587034856,
+      "window_days": 5,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4930555555555556,
+      "coverage80": 0.8055555555555556,
+      "coverage95": 0.9375,
+      "day": "2026-11-16",
+      "scored_hours": 144,
+      "width50_eur": 36.97592892689542,
+      "width80_eur": 74.916778844964,
+      "width95_eur": 130.46264448664516,
+      "window_days": 6,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.5238095238095238,
+      "coverage80": 0.8035714285714286,
+      "coverage95": 0.9464285714285714,
+      "day": "2026-11-17",
+      "scored_hours": 168,
+      "width50_eur": 37.27963817973325,
+      "width80_eur": 75.53444253232898,
+      "width95_eur": 131.10510122839014,
+      "window_days": 7,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.5520833333333334,
+      "coverage80": 0.828125,
+      "coverage95": 0.953125,
+      "day": "2026-11-18",
+      "scored_hours": 192,
+      "width50_eur": 37.57761421449017,
+      "width80_eur": 76.0512134108162,
+      "width95_eur": 132.04481160170715,
+      "window_days": 8,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.49074074074074076,
+      "coverage80": 0.7638888888888888,
+      "coverage95": 0.9074074074074074,
+      "day": "2026-11-19",
+      "scored_hours": 216,
+      "width50_eur": 36.20460077702624,
+      "width80_eur": 73.35346613593296,
+      "width95_eur": 127.3164058514564,
+      "window_days": 9,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.525,
+      "coverage80": 0.7875,
+      "coverage95": 0.9166666666666666,
+      "day": "2026-11-20",
+      "scored_hours": 240,
+      "width50_eur": 35.460441954083244,
+      "width80_eur": 71.87672680369997,
+      "width95_eur": 124.56505256268011,
+      "window_days": 10,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4772727272727273,
+      "coverage80": 0.7537878787878788,
+      "coverage95": 0.9166666666666666,
+      "day": "2026-12-15",
+      "scored_hours": 264,
+      "width50_eur": 34.67478510044105,
+      "width80_eur": 70.33616011096758,
+      "width95_eur": 121.97085332342783,
+      "window_days": 11,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4583333333333333,
+      "coverage80": 0.7361111111111112,
+      "coverage95": 0.9201388888888888,
+      "day": "2026-12-16",
+      "scored_hours": 288,
+      "width50_eur": 33.28826757478722,
+      "width80_eur": 67.56280981986141,
+      "width95_eur": 117.29374119688856,
+      "window_days": 12,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4775641025641026,
+      "coverage80": 0.7564102564102564,
+      "coverage95": 0.9262820512820513,
+      "day": "2026-12-17",
+      "scored_hours": 312,
+      "width50_eur": 32.5895835574239,
+      "width80_eur": 66.14257191470378,
+      "width95_eur": 114.82473376931594,
+      "window_days": 13,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.44345238095238093,
+      "coverage80": 0.7261904761904762,
+      "coverage95": 0.9285714285714286,
+      "day": "2026-12-18",
+      "scored_hours": 336,
+      "width50_eur": 31.7546769091712,
+      "width80_eur": 64.46250652457306,
+      "width95_eur": 111.9099387103299,
+      "window_days": 14,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4305555555555556,
+      "coverage80": 0.7361111111111112,
+      "coverage95": 0.9333333333333333,
+      "day": "2026-12-19",
+      "scored_hours": 360,
+      "width50_eur": 31.107549412676246,
+      "width80_eur": 63.138361079846455,
+      "width95_eur": 109.55641363355066,
+      "window_days": 15,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4192708333333333,
+      "coverage80": 0.7265625,
+      "coverage95": 0.9348958333333334,
+      "day": "2026-12-22",
+      "scored_hours": 384,
+      "width50_eur": 30.58397939250021,
+      "width80_eur": 62.099160262082876,
+      "width95_eur": 107.8167643998438,
+      "window_days": 16,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4117647058823529,
+      "coverage80": 0.7205882352941176,
+      "coverage95": 0.9313725490196079,
+      "day": "2026-12-23",
+      "scored_hours": 408,
+      "width50_eur": 29.85627581918883,
+      "width80_eur": 60.5834450394192,
+      "width95_eur": 105.13715575376276,
+      "window_days": 17,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4097222222222222,
+      "coverage80": 0.7291666666666666,
+      "coverage95": 0.9351851851851852,
+      "day": "2026-12-24",
+      "scored_hours": 432,
+      "width50_eur": 30.223517854348028,
+      "width80_eur": 61.48856620719936,
+      "width95_eur": 107.14224289985107,
+      "window_days": 18,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.3925438596491228,
+      "coverage80": 0.7149122807017544,
+      "coverage95": 0.9298245614035088,
+      "day": "2026-12-25",
+      "scored_hours": 456,
+      "width50_eur": 29.60568015579641,
+      "width80_eur": 60.207919531067716,
+      "width95_eur": 104.76528244053553,
+      "window_days": 19,
+      "window_first_day": "2026-11-06"
+     }
+    ],
+    "rolling_days": 28,
+    "schema": "cp17-evaluation-v1",
+    "tau_eur": 10.0
+   },
+   "window": "prospective"
+  },
+  {
+   "evidence_class": "prospective \u00b7 evaluation in progress until CP-19",
+   "policy": "B0",
+   "record": {
+    "days": [
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       2,
+       9,
+       23,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 9,
+       "80": 23,
+       "95": 24
+      },
+      "day": "2026-11-06",
+      "keys": 24,
+      "mae_eur": 18.903958333333332,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       2,
+       7,
+       14,
+       1,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 815.4750000000004,
+       "80": 2136.072,
+       "95": 3990.2175000000016
+      },
+      "wis_eur": 11.123312648809526,
+      "within_tau_hours": 7
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       7,
+       17,
+       23,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 17,
+       "80": 23,
+       "95": 24
+      },
+      "day": "2026-11-07",
+      "keys": 24,
+      "mae_eur": 11.613437500000005,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       7,
+       10,
+       6,
+       1,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 815.4750000000004,
+       "80": 2136.072,
+       "95": 3990.2175000000016
+      },
+      "wis_eur": 8.793446577380955,
+      "within_tau_hours": 15
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       13,
+       18,
+       21,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 8,
+       "80": 24,
+       "95": 24
+      },
+      "day": "2026-11-08",
+      "keys": 24,
+      "mae_eur": 20.749375000000004,
+      "pit_counts": [
+       0,
+       0,
+       13,
+       5,
+       3,
+       3,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 850.4700000000001,
+       "80": 2107.3500000000004,
+       "95": 3990.2175000000016
+      },
+      "wis_eur": 10.50475223214286,
+      "within_tau_hours": 4
+     },
+     {
+      "at_or_below": [
+       2,
+       21,
+       24,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 0,
+       "80": 3,
+       "95": 22
+      },
+      "day": "2026-11-14",
+      "keys": 24,
+      "mae_eur": 61.632604166666674,
+      "pit_counts": [
+       2,
+       19,
+       3,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 882.4350000000002,
+       "80": 2063.298,
+       "95": 3810.1770000000024
+      },
+      "wis_eur": 31.55106220238096,
+      "within_tau_hours": 0
+     },
+     {
+      "at_or_below": [
+       19,
+       24,
+       24,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 0,
+       "80": 0,
+       "95": 5
+      },
+      "day": "2026-11-15",
+      "keys": 24,
+      "mae_eur": 101.95927083333333,
+      "pit_counts": [
+       19,
+       5,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 882.4350000000003,
+       "80": 2063.2980000000007,
+       "95": 3810.1770000000024
+      },
+      "wis_eur": 66.44904732142858,
+      "within_tau_hours": 0
+     },
+     {
+      "at_or_below": [
+       23,
+       23,
+       24,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 0,
+       "80": 1,
+       "95": 1
+      },
+      "day": "2026-11-16",
+      "keys": 24,
+      "mae_eur": 149.92458333333335,
+      "pit_counts": [
+       23,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 945.5849999999994,
+       "80": 2254.187999999999,
+       "95": 3899.478000000003
+      },
+      "wis_eur": 110.45260267857144,
+      "within_tau_hours": 0
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       6,
+       9,
+       10,
+       13,
+       20
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 4,
+       "80": 13,
+       "95": 20
+      },
+      "day": "2026-11-17",
+      "keys": 24,
+      "mae_eur": 47.18322916666667,
+      "pit_counts": [
+       0,
+       0,
+       6,
+       3,
+       1,
+       3,
+       7,
+       4
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1062.8400000000006,
+       "80": 2450.724,
+       "95": 4336.879500000003
+      },
+      "wis_eur": 25.92425163690476,
+      "within_tau_hours": 1
+     },
+     {
+      "at_or_below": [
+       0,
+       14,
+       15,
+       18,
+       21,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 6,
+       "80": 10,
+       "95": 24
+      },
+      "day": "2026-11-18",
+      "keys": 24,
+      "mae_eur": 69.43604166666667,
+      "pit_counts": [
+       0,
+       14,
+       1,
+       3,
+       3,
+       3,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1188.8250000000003,
+       "80": 2720.267999999999,
+       "95": 4927.495500000002
+      },
+      "wis_eur": 35.80332514880953,
+      "within_tau_hours": 2
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       0,
+       3,
+       4,
+       11
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 3,
+       "80": 4,
+       "95": 11
+      },
+      "day": "2026-11-19",
+      "keys": 24,
+      "mae_eur": 84.55666666666666,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       0,
+       3,
+       1,
+       7,
+       13
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1199.6249999999995,
+       "80": 2722.967999999999,
+       "95": 5011.892999999998
+      },
+      "wis_eur": 57.98271651785715,
+      "within_tau_hours": 0
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       14,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 24,
+       "80": 24,
+       "95": 24
+      },
+      "day": "2026-11-20",
+      "keys": 24,
+      "mae_eur": 9.209062499999993,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       14,
+       10,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1207.8450000000003,
+       "80": 2798.7120000000004,
+       "95": 4792.226999999999
+      },
+      "wis_eur": 9.66841517857143,
+      "within_tau_hours": 13
+     },
+     {
+      "at_or_below": [
+       0,
+       1,
+       8,
+       21,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 16,
+       "80": 23,
+       "95": 24
+      },
+      "day": "2026-12-15",
+      "keys": 24,
+      "mae_eur": 28.979166666666668,
+      "pit_counts": [
+       0,
+       1,
+       7,
+       13,
+       3,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1266.1799999999996,
+       "80": 2977.3740000000007,
+       "95": 5120.992500000002
+      },
+      "wis_eur": 15.22719598214286,
+      "within_tau_hours": 5
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       18,
+       23,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 23,
+       "80": 24,
+       "95": 24
+      },
+      "day": "2026-12-16",
+      "keys": 24,
+      "mae_eur": 8.638541666666669,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       18,
+       5,
+       1,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1266.1799999999996,
+       "80": 2977.3740000000003,
+       "95": 5120.992500000001
+      },
+      "wis_eur": 10.094862648809524,
+      "within_tau_hours": 16
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       3,
+       6,
+       15,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 6,
+       "80": 15,
+       "95": 24
+      },
+      "day": "2026-12-17",
+      "keys": 24,
+      "mae_eur": 34.98739583333333,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       3,
+       3,
+       9,
+       9,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1277.0399999999995,
+       "80": 2979.048,
+       "95": 5120.992500000002
+      },
+      "wis_eur": 19.651343601190476,
+      "within_tau_hours": 3
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       14,
+       19,
+       22,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 19,
+       "80": 22,
+       "95": 24
+      },
+      "day": "2026-12-18",
+      "keys": 24,
+      "mae_eur": 18.58489583333333,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       14,
+       5,
+       3,
+       2,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1227.8399999999997,
+       "80": 2893.1039999999994,
+       "95": 5120.992500000001
+      },
+      "wis_eur": 12.748431101190471,
+      "within_tau_hours": 10
+     },
+     {
+      "at_or_below": [
+       0,
+       3,
+       16,
+       24,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 8,
+       "80": 21,
+       "95": 24
+      },
+      "day": "2026-12-19",
+      "keys": 24,
+      "mae_eur": 45.53322916666665,
+      "pit_counts": [
+       0,
+       3,
+       13,
+       8,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1289.04,
+       "80": 3009.6059999999993,
+       "95": 5120.992500000001
+      },
+      "wis_eur": 20.575040625000003,
+      "within_tau_hours": 0
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       18,
+       24,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 24,
+       "80": 24,
+       "95": 24
+      },
+      "day": "2026-12-22",
+      "keys": 24,
+      "mae_eur": 11.191770833333328,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       18,
+       6,
+       0,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1299.345,
+       "80": 2931.696,
+       "95": 5120.992500000002
+      },
+      "wis_eur": 10.48014181547619,
+      "within_tau_hours": 12
+     },
+     {
+      "at_or_below": [
+       0,
+       4,
+       11,
+       15,
+       21,
+       24,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 10,
+       "80": 20,
+       "95": 24
+      },
+      "day": "2026-12-23",
+      "keys": 24,
+      "mae_eur": 37.83479166666666,
+      "pit_counts": [
+       0,
+       4,
+       7,
+       4,
+       6,
+       3,
+       0,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1299.345,
+       "80": 2931.696,
+       "95": 5120.992500000001
+      },
+      "wis_eur": 19.88884568452381,
+      "within_tau_hours": 6
+     },
+     {
+      "at_or_below": [
+       8,
+       10,
+       13,
+       16,
+       20,
+       21,
+       24
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 7,
+       "80": 11,
+       "95": 16
+      },
+      "day": "2026-12-24",
+      "keys": 24,
+      "mae_eur": 75.92875000000002,
+      "pit_counts": [
+       8,
+       2,
+       3,
+       3,
+       4,
+       1,
+       3,
+       0
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1281.9299999999998,
+       "80": 2931.696,
+       "95": 5120.992500000001
+      },
+      "wis_eur": 45.95641860119048,
+      "within_tau_hours": 4
+     },
+     {
+      "at_or_below": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       10,
+       16
+      ],
+      "canonical_hours": 24,
+      "completeness": 1.0,
+      "covered": {
+       "50": 1,
+       "80": 10,
+       "95": 16
+      },
+      "day": "2026-12-25",
+      "keys": 24,
+      "mae_eur": 67.86729166666669,
+      "pit_counts": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       9,
+       6,
+       8
+      ],
+      "scored": true,
+      "scored_hours": 24,
+      "width_sum_eur": {
+       "50": 1294.9050000000002,
+       "80": 2995.0559999999996,
+       "95": 5120.992500000001
+      },
+      "wis_eur": 39.8117400297619,
+      "within_tau_hours": 0
+     },
+     {
+      "canonical_hours": 24,
+      "completeness": 0.0,
+      "day": "2026-12-26",
+      "keys": 24,
+      "scored": false,
+      "scored_hours": 0
+     }
+    ],
+    "pooled": {
+     "coverage": {
+      "50": {
+       "covered_hours": 185,
+       "mean_width_eur": 46.82634868421052,
+       "nominal": 0.5,
+       "scored_hours": 456,
+       "share": 0.4057017543859649
+      },
+      "80": {
+       "covered_hours": 295,
+       "mean_width_eur": 109.82368421052631,
+       "nominal": 0.8,
+       "scored_hours": 456,
+       "share": 0.6469298245614035
+      },
+      "95": {
+       "covered_hours": 379,
+       "mean_width_eur": 194.40331578947374,
+       "nominal": 0.95,
+       "scored_hours": 456,
+       "share": 0.831140350877193
+      }
+     },
+     "mae_eur": 47.61652960526316,
+     "partial_days": 0,
+     "pending_or_unscored_days": 1,
+     "percentage": {
+      "label": "share of scored hours within \u00b110 EUR/MWh of the published price",
+      "scored_hours": 456,
+      "share": 0.2149122807017544,
+      "tau_eur": 10.0,
+      "within_hours": 98
+     },
+     "pit": [
+      {
+       "band": 0,
+       "count": 52,
+       "nominal_share": 0.025,
+       "share": 0.11403508771929824
+      },
+      {
+       "band": 1,
+       "count": 48,
+       "nominal_share": 0.075,
+       "share": 0.10526315789473684
+      },
+      {
+       "band": 2,
+       "count": 54,
+       "nominal_share": 0.15,
+       "share": 0.11842105263157894
+      },
+      {
+       "band": 3,
+       "count": 115,
+       "nominal_share": 0.25,
+       "share": 0.25219298245614036
+      },
+      {
+       "band": 4,
+       "count": 70,
+       "nominal_share": 0.25,
+       "share": 0.15350877192982457
+      },
+      {
+       "band": 5,
+       "count": 56,
+       "nominal_share": 0.15,
+       "share": 0.12280701754385964
+      },
+      {
+       "band": 6,
+       "count": 36,
+       "nominal_share": 0.075,
+       "share": 0.07894736842105263
+      },
+      {
+       "band": 7,
+       "count": 25,
+       "nominal_share": 0.025,
+       "share": 0.05482456140350877
+      }
+     ],
+     "reliability": [
+      {
+       "at_or_below": 52,
+       "level": 0.025,
+       "name": "p025",
+       "scored_hours": 456,
+       "share": 0.11403508771929824
+      },
+      {
+       "at_or_below": 100,
+       "level": 0.1,
+       "name": "p10",
+       "scored_hours": 456,
+       "share": 0.21929824561403508
+      },
+      {
+       "at_or_below": 154,
+       "level": 0.25,
+       "name": "p25",
+       "scored_hours": 456,
+       "share": 0.33771929824561403
+      },
+      {
+       "at_or_below": 269,
+       "level": 0.5,
+       "name": "p50",
+       "scored_hours": 456,
+       "share": 0.5899122807017544
+      },
+      {
+       "at_or_below": 339,
+       "level": 0.75,
+       "name": "p75",
+       "scored_hours": 456,
+       "share": 0.743421052631579
+      },
+      {
+       "at_or_below": 395,
+       "level": 0.9,
+       "name": "p90",
+       "scored_hours": 456,
+       "share": 0.8662280701754386
+      },
+      {
+       "at_or_below": 431,
+       "level": 0.975,
+       "name": "p975",
+       "scored_hours": 456,
+       "share": 0.9451754385964912
+      }
+     ],
+     "scored_days": 19,
+     "scored_hours": 456,
+     "wis_eur": 29.615102749060156
+    },
+    "rolling": [
+     {
+      "coverage50": 0.375,
+      "coverage80": 0.9583333333333334,
+      "coverage95": 1.0,
+      "day": "2026-11-06",
+      "scored_hours": 24,
+      "width50_eur": 33.97812500000001,
+      "width80_eur": 89.003,
+      "width95_eur": 166.25906250000006,
+      "window_days": 1,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.5416666666666666,
+      "coverage80": 0.9583333333333334,
+      "coverage95": 1.0,
+      "day": "2026-11-07",
+      "scored_hours": 48,
+      "width50_eur": 33.97812500000001,
+      "width80_eur": 89.003,
+      "width95_eur": 166.25906250000006,
+      "window_days": 2,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4722222222222222,
+      "coverage80": 0.9722222222222222,
+      "coverage95": 1.0,
+      "day": "2026-11-08",
+      "scored_hours": 72,
+      "width50_eur": 34.46416666666668,
+      "width80_eur": 88.60408333333334,
+      "width95_eur": 166.25906250000006,
+      "window_days": 3,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.3541666666666667,
+      "coverage80": 0.7604166666666666,
+      "coverage95": 0.9791666666666666,
+      "day": "2026-11-14",
+      "scored_hours": 96,
+      "width50_eur": 35.04015625000001,
+      "width80_eur": 87.94575000000002,
+      "width95_eur": 164.38364062500008,
+      "window_days": 4,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.2833333333333333,
+      "coverage80": 0.6083333333333333,
+      "coverage95": 0.825,
+      "day": "2026-11-15",
+      "scored_hours": 120,
+      "width50_eur": 35.38575000000001,
+      "width80_eur": 87.55075000000001,
+      "width95_eur": 163.25838750000008,
+      "window_days": 5,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.2361111111111111,
+      "coverage80": 0.5138888888888888,
+      "coverage95": 0.6944444444444444,
+      "day": "2026-11-16",
+      "scored_hours": 144,
+      "width50_eur": 36.05468750000001,
+      "width80_eur": 88.61304166666667,
+      "width95_eur": 163.12836458333342,
+      "window_days": 6,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.2261904761904762,
+      "coverage80": 0.5178571428571429,
+      "coverage95": 0.7142857142857143,
+      "day": "2026-11-17",
+      "scored_hours": 168,
+      "width50_eur": 37.23044642857143,
+      "width80_eur": 90.54167857142858,
+      "width95_eur": 165.63907142857153,
+      "window_days": 7,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.22916666666666666,
+      "coverage80": 0.5052083333333334,
+      "coverage95": 0.75,
+      "day": "2026-11-18",
+      "scored_hours": 192,
+      "width50_eur": 38.76843750000001,
+      "width80_eur": 93.39203125,
+      "width95_eur": 170.5982265625001,
+      "window_days": 8,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.2175925925925926,
+      "coverage80": 0.4675925925925926,
+      "coverage95": 0.7175925925925926,
+      "day": "2026-11-19",
+      "scored_hours": 216,
+      "width50_eur": 40.01465277777778,
+      "width80_eur": 95.62147222222221,
+      "width95_eur": 174.84607638888897,
+      "window_days": 9,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.29583333333333334,
+      "coverage80": 0.5208333333333334,
+      "coverage95": 0.7458333333333333,
+      "day": "2026-11-20",
+      "scored_hours": 240,
+      "width50_eur": 41.04587500000001,
+      "width80_eur": 97.72062499999998,
+      "width95_eur": 177.32908125000006,
+      "window_days": 10,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.32954545454545453,
+      "coverage80": 0.5606060606060606,
+      "coverage95": 0.7689393939393939,
+      "day": "2026-12-15",
+      "scored_hours": 264,
+      "width50_eur": 42.11056818181818,
+      "width80_eur": 100.11486363636364,
+      "width95_eur": 180.6059545454546,
+      "window_days": 11,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.3819444444444444,
+      "coverage80": 0.5972222222222222,
+      "coverage95": 0.7881944444444444,
+      "day": "2026-12-16",
+      "scored_hours": 288,
+      "width50_eur": 42.9978125,
+      "width80_eur": 102.1100625,
+      "width95_eur": 183.33668229166673,
+      "window_days": 12,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.3717948717948718,
+      "coverage80": 0.5993589743589743,
+      "coverage95": 0.8044871794871795,
+      "day": "2026-12-17",
+      "scored_hours": 312,
+      "width50_eur": 43.78336538461539,
+      "width80_eur": 103.80367307692308,
+      "width95_eur": 185.64729807692314,
+      "window_days": 13,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4017857142857143,
+      "coverage80": 0.6220238095238095,
+      "coverage95": 0.8184523809523809,
+      "day": "2026-12-18",
+      "scored_hours": 336,
+      "width50_eur": 44.310267857142854,
+      "width80_eur": 104.99955357142856,
+      "width95_eur": 187.6278258928572,
+      "window_days": 14,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.3972222222222222,
+      "coverage80": 0.6388888888888888,
+      "coverage95": 0.8305555555555556,
+      "day": "2026-12-19",
+      "scored_hours": 360,
+      "width50_eur": 44.93691666666666,
+      "width80_eur": 106.3596,
+      "width95_eur": 189.3442833333334,
+      "window_days": 15,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4348958333333333,
+      "coverage80": 0.6614583333333334,
+      "coverage95": 0.8411458333333334,
+      "day": "2026-12-22",
+      "scored_hours": 384,
+      "width50_eur": 45.51207031249999,
+      "width80_eur": 107.34675,
+      "width95_eur": 190.84618359375006,
+      "window_days": 16,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4338235294117647,
+      "coverage80": 0.6715686274509803,
+      "coverage95": 0.8504901960784313,
+      "day": "2026-12-23",
+      "scored_hours": 408,
+      "width50_eur": 46.01955882352941,
+      "width80_eur": 108.21776470588235,
+      "width95_eur": 192.1713897058824,
+      "window_days": 17,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.42592592592592593,
+      "coverage80": 0.6597222222222222,
+      "coverage95": 0.8402777777777778,
+      "day": "2026-12-24",
+      "scored_hours": 432,
+      "width50_eur": 46.430347222222224,
+      "width80_eur": 108.99199999999999,
+      "width95_eur": 193.34935069444452,
+      "window_days": 18,
+      "window_first_day": "2026-11-06"
+     },
+     {
+      "coverage50": 0.4057017543859649,
+      "coverage80": 0.6469298245614035,
+      "coverage95": 0.831140350877193,
+      "day": "2026-12-25",
+      "scored_hours": 456,
+      "width50_eur": 46.82634868421052,
+      "width80_eur": 109.82368421052631,
+      "width95_eur": 194.40331578947374,
+      "window_days": 19,
+      "window_first_day": "2026-11-06"
+     }
+    ],
+    "rolling_days": 28,
+    "schema": "cp17-evaluation-v1",
+    "tau_eur": 10.0
+   },
+   "window": "prospective"
+  }
+ ]
+}
