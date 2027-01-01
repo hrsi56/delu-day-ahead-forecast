@@ -5855,6 +5855,51 @@
    "sha256": "c693c3bd32b43e37a34ed79e93cb331a3209dc8428599db5892eb71b50dbe01f",
    "source": "entsoe",
    "status": 200
+  },
+  {
+   "body": "bodies/f7d3122ae315367f9273a3ba0768815eefcc3d0180e1b889da48e88936e1e14e.gz",
+   "bytes": 963,
+   "covers": [
+    "2027-01-02"
+   ],
+   "document_time_utc": "2027-01-01T10:11:26Z",
+   "error": null,
+   "id": "load_forecast-entsoe-document-00@20270101T101107Zn0136",
+   "input": "load_forecast",
+   "note": "",
+   "origin": "entsoe retrieval",
+   "provenance": "live",
+   "publication": {
+    "2027-01-02": {
+     "basis": "retrieved and archived by the pipeline at this instant",
+     "basis_id": "retrieval_time",
+     "utc": "2027-01-01T10:11:25Z"
+    }
+   },
+   "request": {
+    "credential_variable": "ENTSOE_API_TOKEN",
+    "headers": {},
+    "method": "GET",
+    "params": {
+     "documentType": "A65",
+     "outBiddingZone_Domain": "10Y1001A1001A82H",
+     "periodEnd": "202701022300",
+     "periodStart": "202701012300",
+     "processType": "A01"
+    },
+    "range": null,
+    "scope": [
+     "market",
+     "2027-01-02"
+    ],
+    "url": "https://web-api.tp.entsoe.eu/api"
+   },
+   "resolution": "",
+   "retrieved_utc": "2027-01-01T10:11:25Z",
+   "role": "document",
+   "sha256": "f7d3122ae315367f9273a3ba0768815eefcc3d0180e1b889da48e88936e1e14e",
+   "source": "entsoe",
+   "status": 200
   }
  ],
  "schema": "cp18-live-archive-day-v1"
